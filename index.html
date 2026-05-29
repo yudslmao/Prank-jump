@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Prank Page</title>
+  <style>
+    body {
+      background: black;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+
+    #scare {
+      display: none;
+      font-size: 80px;
+    }
+
+    button {
+      font-size: 24px;
+      padding: 15px 30px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Click the button</h1>
+
+<button onclick="showScare()">Click Me</button>
+
+<div id="scare">😱 BOO!</div>
+
+<script>
+function showScare() {
+  document.querySelector("button").style.display = "none";
+  document.querySelector("h1").style.display = "none";
+  document.getElementById("scare").style.display = "block";
+}
+</script>
+
+</body>
+</html>
