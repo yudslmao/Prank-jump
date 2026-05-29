@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Click me</title>
+  <style>
+    body {
+      background: black;
+      color: white;
+      text-align: center;
+      font-family: Arial;
+      margin-top: 200px;
+    }
+    #scare {
+      display: none;
+      font-size: 80px;
+    }
+    button {
+      font-size: 30px;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Ready?</h1>
+  <button onclick="startPrank()">Click here</button>
+
+  <div id="scare">😱 BOO!</div>
+
+  <audio id="sound" src="sound.mp3"></audio>
+
+  <script>
+    function startPrank() {
+      document.querySelector("button").style.display = "none";
+      document.querySelector("h1").style.display = "none";
+      document.getElementById("scare").style.display = "block";
+
+      let audio = document.getElementById("sound");
+      audio.volume = 0.5; // not too loud
+      audio.play();
+    }
+  </script>
+</body>
+</html>
